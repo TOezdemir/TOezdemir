@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I am Tolgay 👋</h1>
 
 <p align="center">
-  <b>Procurement Transformation · Technical Solution Consulting · Digital Processes</b><br/>
+  <b>Procurement Transformation · AI-assisted Process Automation · Ivalua</b><br/>
   📍 Haltern am See, Germany
 </p>
 
@@ -19,11 +19,14 @@ I work at the intersection of **strategic procurement, process improvement,
 and digital transformation**.
 
 My background combines more than five years of project-based technical
-procurement with hands-on experience in procurement technology. I have managed
-CapEx-dominated sourcing across multiple industrial projects with a total
-procurement volume of approximately **€8–16M**.
+procurement with hands-on experience in procurement technology and AI-assisted
+process automation. I have managed CapEx-dominated sourcing across multiple
+industrial projects with a total procurement volume of approximately **€8–16M**.
 
-Today, I combine business-process understanding with technical implementation:
+Most recently, I designed and implemented Claude-based workflows for supplier
+correspondence, quote comparison, invoice checks and reporting, and I operated
+a locally hosted LLM for confidential supplier data. I combine
+business-process understanding with technical implementation:
 **Ivalua, process analysis, SQL-based data migration, system configuration,
 and modern web technologies.**
 
@@ -31,10 +34,11 @@ and modern web technologies.**
 
 - Strategic procurement and project purchasing
 - Supplier management, commercial negotiations, and delivery coordination
+- AI-assisted process automation in procurement (Claude workflows, locally hosted LLM)
 - Procurement transformation and eProcurement
-- Ivalua implementation, process analysis, and requirements translation
+- Ivalua, process analysis, and requirements translation
 - SQL-based data migration, data quality, and system configuration
-- Digital workflows, business analysis, and technical solution consulting
+- Business analysis and procurement technology consulting
 
 ## 🏭 Professional context
 
@@ -42,7 +46,16 @@ and modern web technologies.**
 - International supplier and stakeholder coordination
 - Experience with technical components, instruments, motors, gearboxes,
   project-related services, and lifecycle-related purchasing activities
-- Ivalua L1 Fundamentals and L2 Administration certified
+- Ivalua L1 Fundamentals and L2 Administration certificates (v178, 2025)
+
+## 🤖 AI in practice
+
+Design and implementation of Claude-based workflows for supplier correspondence,
+quote comparison, invoice checks and reporting (RCT Engineering, 2025). Setup and
+operation of a locally hosted LLM for confidential project and supplier data.
+
+A public demonstrator with fictional data is available in
+[claude-procurement-workflow](https://github.com/TOezdemir/claude-procurement-workflow).
 
 ## 🌍 Languages
 
@@ -85,14 +98,14 @@ user-oriented, and maintainable solutions.
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)
 ![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white)
 
-**AI literacy**
+**AI tools**
 ![Perplexity](https://img.shields.io/badge/Perplexity_AI-20808D?style=flat&logo=perplexity&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-181717?style=flat&logo=github&logoColor=white)
 
-> Proficient AI User – active, critical use of AI tools in day-to-day development:
-> Prompt engineering, co-coding, workflow automation, verification of results.
+> Hands-on use of AI tools in procurement and development: workflow automation,
+> prompt design, co-coding and verification of results.
 > Awareness of hallucinations, contextual limitations and systemic bias.
 
 ---
@@ -101,6 +114,7 @@ user-oriented, and maintainable solutions.
 
 | Project | Description | Tech |
 |---------|-------------|------|
+| [🤖 Claude Procurement Workflow](https://github.com/TOezdemir/claude-procurement-workflow) | Concept and code demonstrator for quote comparison in technical procurement. Fictional data, not yet run with an API key | TypeScript, Claude API |
 | [🌐 Portfolio](https://github.com/TOezdemir/portfolio) | Personal portfolio website – live at [tolgay-oezdemir.de](https://tolgay-oezdemir.de) | HTML, CSS, JavaScript |
 | [🥘 Recipes](https://github.com/TOezdemir/project-recipebook) | Digital recipe collection with search function and categories | React, TypeScript, Supabase |
 | [🌙 Silent Moon](https://github.com/TOezdemir/Abschlussprojekt-Silent-Moon) | Final project: meditation and wellness app | TypeScript, React |
@@ -112,14 +126,22 @@ user-oriented, and maintainable solutions.
 ## 💼 Career
 
 ```
-🔹 Technical Solution Consultant (2025)
-   Implementation of e-procurement software solutions (Ivalua)
+🔹 Job search since 01/2026
+   Focus: procurement, digitalization, AI process automation
+🔹 Consultant (Procurement Technology), van Laack & partners (10/2025 – 12/2025)
+   Ivalua platform, sourcing and procurement processes, SQL-based data migration,
+   system configuration, Ivalua L1 and L2 certifications
    Consulting projects: Solution Design Workshop (van Laack & Partners),
    Requirements engineering in e-procurement (Parasus)
-🔹 Web Development Bootcamp (2024)
+🔹 Strategic Project Buyer, RCT Engineering (01/2025 – 09/2025)
+   Project procurement plus analysis and AI-assisted automation of procurement
+   and administrative processes with Claude, locally hosted LLM
+🔹 Web Development Bootcamp, SuperCode (06/2024 – 11/2024)
    Full-stack development with TypeScript, React and Node.js
-🔹 Strategic Project Buyer / Lead Buyer (approx. 2019 – 2024)
-   Independently managing procurement projects,
+🔹 Strategic Purchaser, Kubota Brabender (04/2024 – 06/2024)
+   Project-based procurement support, supplier management and evaluations
+🔹 Strategic Project Buyer, RCT Engineering (11/2019 – 03/2024)
+   Sole buyer for CapEx-dominated plant engineering projects,
    supplier negotiations and cross-functional collaboration
 ```
 
